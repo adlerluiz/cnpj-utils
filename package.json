@@ -1,0 +1,31 @@
+{
+  "name": "@adlerluiz/cnpj-utils",
+  "version": "1.0.0",
+  "description": "Validador de CNPJ simples e rápido, com suporte ao novo formato alfanumérico (2026).",
+  "homepage": "http://github.com/adlerluiz/cnpj-utils",
+  "repository": {
+    "type": "git",
+    "url": "git://github.com/adlerluiz/cnpj-utils"
+  },
+  "main": "lib/index.js",
+  "types": "types/index.d.ts",
+  "files": [
+    "lib",
+    "types"
+  ],
+  "scripts": {
+    "test": "node test/index.test.js"
+  },
+  "keywords": [
+    "cnpj",
+    "validador",
+    "gerador",
+    "alfanumerico",
+    "2026",
+    "brasil",
+    "documentacao",
+    "receita-federal"
+  ],
+  "author": "Adler Luiz <adlerluiz10@gmail.com>",
+  "license": "MIT"
+}
